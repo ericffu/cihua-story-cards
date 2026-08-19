@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["language_code", "title", "title_zh", "story_text", "translation_zh", "image_prompt", "quality_checks", "vocabulary"],
+  "properties": {
+    "language_code": {"type": "string", "enum": ["en", "es"]},
+    "title": {"type": "string", "minLength": 2, "maxLength": 120},
+    "title_zh": {"type": "string", "minLength": 2, "maxLength": 80},
+    "story_text": {"type": "string", "minLength": 120},
+    "translation_zh": {"type": "string", "minLength": 20},
+    "image_prompt": {"type": "string", "minLength": 20, "maxLength": 600},
+    "quality_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["all_words_used", "meanings_accurate", "coherent_story", "complete_ending", "supporting_vocabulary_appropriate"],
+      "properties": {
+        "all_words_used": {"type": "boolean"},
+        "meanings_accurate": {"type": "boolean"},
+        "coherent_story": {"type": "boolean"},
+        "complete_ending": {"type": "boolean"},
+        "supporting_vocabulary_appropriate": {"type": "boolean"}
+      }
+    },
+    "vocabulary": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["input_word", "lemma", "used_form", "pronunciation", "part_of_speech", "grammar_note", "meaning_zh", "translation_phrase_zh", "story_sentence"],
+        "properties": {
+          "input_word": {"type": "string", "minLength": 1, "maxLength": 60},
+          "lemma": {"type": "string", "minLength": 1, "maxLength": 60},
+          "used_form": {"type": "string", "minLength": 1, "maxLength": 60},
+          "pronunciation": {"type": "string", "maxLength": 120},
+          "part_of_speech": {"type": "string", "minLength": 1, "maxLength": 80},
+          "grammar_note": {"type": "string", "maxLength": 160},
+          "meaning_zh": {"type": "string", "minLength": 1, "maxLength": 160},
+          "translation_phrase_zh": {"type": "string", "minLength": 1, "maxLength": 80},
+          "story_sentence": {"type": "string", "minLength": 2, "maxLength": 500}
+        }
+      }
+    }
+  }
+}

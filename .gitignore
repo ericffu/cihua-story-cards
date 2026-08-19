@@ -1,0 +1,6 @@
+data/
+artifacts/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/

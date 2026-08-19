@@ -1,0 +1,34 @@
+[
+  {
+    "language_code": "en",
+    "title": "The Lighthouse Ledger",
+    "title_zh": "灯塔账簿",
+    "story_text": "At dusk, Mara found a fragile envelope wedged beneath the door of the old lighthouse. Inside was a page torn from the harbor ledger, marked with a circle around a boat that had vanished twenty years earlier. A faint glimmer moved beyond the breakwater, although no ship was expected that night. Mara carried the page to the keeper, who recognized his brother's handwriting and immediately launched the small rescue boat. They followed the light through a curtain of rain and discovered a young sailor clinging to the same missing boat, newly exposed by the storm. By midnight, everyone was safe on shore. The keeper returned the page to the ledger and wrote one final line: some stories wait for the right tide to finish.",
+    "translation_zh": "黄昏时，玛拉在旧灯塔门下发现了一封脆弱的信。信里是一页从港口账簿上撕下的纸，上面圈出了一艘二十年前失踪的船。防波堤外有一道微光移动，尽管当晚并没有船只进港。玛拉把纸页交给守塔人，他认出了兄弟的笔迹，立刻驾驶救援艇出海。他们穿过雨幕追随微光，发现一名年轻水手正抓着那艘被风暴重新暴露出来的失踪船只。午夜前，所有人都安全回到岸上。守塔人把纸页放回账簿，写下最后一句：有些故事，只是在等待合适的潮水来完成。",
+    "image_prompt": "Editorial story illustration, a midnight lighthouse keeper and a young woman launching a small rescue boat toward a mysterious glimmer beyond a stormy harbor, deep navy sea, warm copper lantern light, cinematic 4:3 composition, painterly texture, no text, no watermark.",
+    "quality_checks": {"all_words_used": true, "meanings_accurate": true, "coherent_story": true, "complete_ending": true, "supporting_vocabulary_appropriate": true},
+    "vocabulary": [
+      {"input_word": "fragile", "lemma": "fragile", "used_form": "fragile", "pronunciation": "/ˈfrædʒaɪl/", "part_of_speech": "adjective", "grammar_note": "", "meaning_zh": "易碎的；脆弱的", "translation_phrase_zh": "脆弱的", "story_sentence": "At dusk, Mara found a fragile envelope wedged beneath the door of the old lighthouse."},
+      {"input_word": "harbor", "lemma": "harbor", "used_form": "harbor", "pronunciation": "/ˈhɑːrbər/", "part_of_speech": "noun", "grammar_note": "", "meaning_zh": "港口", "translation_phrase_zh": "港口", "story_sentence": "Inside was a page torn from the harbor ledger."},
+      {"input_word": "ledger", "lemma": "ledger", "used_form": "ledger", "pronunciation": "/ˈledʒər/", "part_of_speech": "noun", "grammar_note": "", "meaning_zh": "账簿；登记簿", "translation_phrase_zh": "账簿", "story_sentence": "Inside was a page torn from the harbor ledger."},
+      {"input_word": "rescue", "lemma": "rescue", "used_form": "rescue", "pronunciation": "/ˈreskjuː/", "part_of_speech": "adjective / noun", "grammar_note": "在故事中修饰 boat", "meaning_zh": "救援；营救", "translation_phrase_zh": "救援", "story_sentence": "The keeper immediately launched the small rescue boat."},
+      {"input_word": "glimmer", "lemma": "glimmer", "used_form": "glimmer", "pronunciation": "/ˈɡlɪmər/", "part_of_speech": "noun", "grammar_note": "", "meaning_zh": "微光", "translation_phrase_zh": "微光", "story_sentence": "A faint glimmer moved beyond the breakwater."}
+    ]
+  },
+  {
+    "language_code": "es",
+    "title": "El recuerdo del sendero azul",
+    "title_zh": "蓝色小径的回忆",
+    "story_text": "Cada verano, Lucía caminaba por un sendero de piedra que terminaba frente a una casa abandonada. Una mañana, la brisa empujó la puerta y dejó al descubierto una caja de madera. Dentro encontró una brújula, una fotografía y una nota escrita por su abuelo. El hallazgo explicaba por qué él hablaba siempre de una fuente escondida en la montaña. Aunque el cielo comenzó a oscurecerse, Lucía fue valiente y siguió la dirección marcada por la brújula. Tras una subida difícil, encontró la fuente bajo un arco de árboles. Allí comprendió que la fotografía mostraba a su familia en aquel mismo lugar. Guardó la brújula como recuerdo y regresó antes de la tormenta, sabiendo que el viejo camino ya no conducía a una ruina, sino a una historia recuperada.",
+    "translation_zh": "每年夏天，露西亚都会沿着一条石头小路走到一栋废弃的房子前。一天早晨，微风推开房门，露出一个木盒。盒子里有指南针、照片和祖父留下的字条。这一发现解释了为什么祖父总会提起山中隐藏的泉水。尽管天色开始变暗，露西亚仍勇敢地按照指南针的方向前进。艰难爬坡后，她在树木形成的拱门下找到了泉水。她这才明白，照片中的家人正站在同一个地方。她把指南针作为纪念带回，并在暴风雨到来前返家。那条旧路不再通向废墟，而是通向一段被重新找回的故事。",
+    "image_prompt": "Editorial story illustration, a young Spanish woman on a blue-stone mountain path holding an antique compass beside a hidden spring under an arch of trees, late-summer breeze, deep blue and warm terracotta palette, cinematic 4:3 composition, painterly texture, no text, no watermark.",
+    "quality_checks": {"all_words_used": true, "meanings_accurate": true, "coherent_story": true, "complete_ending": true, "supporting_vocabulary_appropriate": true},
+    "vocabulary": [
+      {"input_word": "brisa", "lemma": "brisa", "used_form": "brisa", "pronunciation": "/ˈbɾisa/", "part_of_speech": "sustantivo", "grammar_note": "femenino: la brisa", "meaning_zh": "微风", "translation_phrase_zh": "微风", "story_sentence": "Una mañana, la brisa empujó la puerta."},
+      {"input_word": "sendero", "lemma": "sendero", "used_form": "sendero", "pronunciation": "/senˈdeɾo/", "part_of_speech": "sustantivo", "grammar_note": "masculino: el sendero", "meaning_zh": "小路；路径", "translation_phrase_zh": "小路", "story_sentence": "Lucía caminaba por un sendero de piedra."},
+      {"input_word": "valiente", "lemma": "valiente", "used_form": "valiente", "pronunciation": "/baˈljente/", "part_of_speech": "adjetivo", "grammar_note": "阴阳性同形", "meaning_zh": "勇敢的", "translation_phrase_zh": "勇敢地", "story_sentence": "Lucía fue valiente y siguió la dirección marcada por la brújula."},
+      {"input_word": "hallazgo", "lemma": "hallazgo", "used_form": "hallazgo", "pronunciation": "/aˈʝaθɣo/", "part_of_speech": "sustantivo", "grammar_note": "masculino: el hallazgo", "meaning_zh": "发现；发现物", "translation_phrase_zh": "发现", "story_sentence": "El hallazgo explicaba por qué él hablaba de una fuente escondida."},
+      {"input_word": "recuerdo", "lemma": "recuerdo", "used_form": "recuerdo", "pronunciation": "/reˈkweɾðo/", "part_of_speech": "sustantivo", "grammar_note": "masculino: el recuerdo", "meaning_zh": "回忆；纪念物", "translation_phrase_zh": "纪念", "story_sentence": "Guardó la brújula como recuerdo."}
+    ]
+  }
+]

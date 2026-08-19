@@ -1,0 +1,4 @@
+interface:
+  display_name: "词话"
+  short_description: "随机抽取英语或基础西语词汇，写成完整故事，并收进本地可翻面的词卡工作台"
+  default_prompt: "Use $cihua-story-cards to draw words from CET-4, IELTS, or the basic Spanish bank when needed, turn them into a coherent story card, and save it to my local 词话 workspace."
